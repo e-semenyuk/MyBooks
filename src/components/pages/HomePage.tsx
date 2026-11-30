@@ -14,6 +14,7 @@ interface HomePageProps {
 
 const SORT_OPTIONS = [
   { value: 'title', label: 'Title, A to Z' },
+  { value: 'title_desc', label: 'Title, Z to A' },
   { value: 'price_asc', label: 'Price, low to high' },
   { value: 'price_desc', label: 'Price, high to low' },
   { value: 'newest', label: 'Newest first' },

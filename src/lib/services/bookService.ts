@@ -25,6 +25,7 @@ export interface BookListFilters {
 
 const ORDER_BY: Record<BookSort, Prisma.BookOrderByWithRelationInput[]> = {
   title: [{ title: 'asc' }, { id: 'asc' }],
+  title_desc: [{ title: 'desc' }, { id: 'desc' }],
   price_asc: [{ priceCents: 'asc' }, { title: 'asc' }],
   price_desc: [{ priceCents: 'desc' }, { title: 'asc' }],
   newest: [{ createdAt: 'desc' }, { id: 'desc' }],
