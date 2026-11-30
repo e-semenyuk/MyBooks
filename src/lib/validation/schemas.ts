@@ -151,7 +151,7 @@ export const returnOrderSchema = z.object({
   reason: z.string().trim().max(500, 'Reason must be at most 500 characters').optional().default(''),
 })
 
-export const BOOK_SORTS = ['title', 'price_asc', 'price_desc', 'newest'] as const
+export const BOOK_SORTS = ['title', 'title_desc', 'price_asc', 'price_desc', 'newest'] as const
 export type BookSort = (typeof BOOK_SORTS)[number]
 
 const optionalText = z
